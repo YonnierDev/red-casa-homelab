@@ -1,0 +1,7 @@
+*.key
+*.pem
+*.env
+*.secret
+*.bak
+backup*.cfg
+evidencias/raw/
